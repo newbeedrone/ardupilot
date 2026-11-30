@@ -149,8 +149,7 @@ default.
 
 ## Ethernet
 
-Ethernet is enabled by default using DHCP. Network port 1 is configured as a
-MAVLink 2 UDP server on port 14550.
+Ethernet is disabled by default. Set `NET_ENABLE` to `1` and reboot to enable it.
 
 ## External SPI
 
